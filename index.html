@@ -100,8 +100,8 @@
                                         <i class="fa fa-bell text-muted fa-lg  "></i>
                                     </a>
                                 </li>
-                                <li class="nav-item ml-md-auto ">
-                                    <a href="#" class="nav-link ">
+                                <li class="nav-item ml-md-auto">
+                                    <a href="#" class="nav-link" data-toggle="modal" data-target="#mySignOut">
                                         <i class="fa fa-sign-out-alt text-danger fa-lg  "></i>
                                     </a>
                                 </li>
@@ -110,15 +110,35 @@
                     </div>
                 </div>
                 <!-- end of top-nav-->
-
-
             </div>
         </div>
     </div>
 </nav>
-
-
 <!-- end of navbar -->
+
+<!-- modal -->
+<div class="modal fade" id="mySignOut" cla>
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title">Want to sign out?</h4>
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                Press logout to leave
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-success" data-dismiss="modal">
+                    Stay here
+                </button>
+                <button type="button" class="btn-danger" data-dismiss="modal">
+                    Logout
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- end of modal -->
 
 
 <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
